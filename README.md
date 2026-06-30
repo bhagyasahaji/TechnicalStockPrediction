@@ -1,0 +1,2 @@
+# TechnicalStockPrediction
+TechnicalStockPrediction Vibe Coding
